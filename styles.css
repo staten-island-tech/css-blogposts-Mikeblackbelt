@@ -1,0 +1,47 @@
+body,
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #262527;
+} 
+
+.top {
+    width: 400px;
+    margin: 0 auto;
+    background-color: rgba(62, 64, 64, 0.6);
+    border-radius: 2px;
+    font-size: 3em;
+    animation: orbit 20s linear infinite;
+    text-align: center;
+}
+
+.top span:nth-child(1) { animation: shiftGradient 4.7s infinite; animation-delay: 0s; }
+.top span:nth-child(2) { animation: shiftGradient 4.7s infinite; animation-delay: 0.7s; }
+.top span:nth-child(3) { animation: shiftGradient 4.7s infinite; animation-delay: 1.3s; }
+.top span:nth-child(4) { animation: shiftGradient 4.7s infinite; animation-delay: 2s; }
+.top span:nth-child(5) { animation: shiftGradient 4.7s infinite; animation-delay: 2.7s; }
+.top span:nth-child(6) { animation: shiftGradient 4.7s infinite; animation-delay: 3.3s; }
+.top span:nth-child(7) { animation: shiftGradient 4.7s infinite; animation-delay: 4s; }
+.top span:nth-child(8) { animation: shiftGradient 4.7s infinite; animation-delay: 4.7s; }
+.top span:nth-child(9) { animation: shiftGradient 4.7s infinite; animation-delay: 5.3s; }
+.top span:nth-child(10) { animation: shiftGradient 4.7s infinite; animation-delay: 6s; }
+.top span:nth-child(11) { animation: shiftGradient 4.7s infinite; animation-delay: 6.7s; }
+.top span:nth-child(12) { animation: shiftGradient 4.7s infinite; animation-delay: 7.3s; }
+
+
+@keyframes shiftGradient {
+    0%, 100% { background: linear-gradient(90deg, #6a0dad, #00fff7, #ffb347); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    14% { background: linear-gradient(120deg, #00fff7, #ff00d4, #43e97b); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    28% { background: linear-gradient(150deg, #ff00d4, #ff7f50, #38f9d7); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    42% { background: linear-gradient(180deg, #ff7f50, #00d2ff, #fa709a); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    57% { background: linear-gradient(150deg, #00d2ff, #ff6ec7, #ffe53b); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    71% { background: linear-gradient(120deg, #ff6ec7, #7f00ff, #23a6d5); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    85% { background: linear-gradient(90deg, #7f00ff, #00fff7, #f64f59); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+}
+
+@keyframes orbit {
+    0% { transform: rotate(0deg) translateX(100px) rotate(0deg); }
+    50% { transform: rotate(180deg) translateX(100px) rotate(-180deg); }
+    100% { transform: rotate(360deg) translateX(100px) rotate(-360deg); }
+}
