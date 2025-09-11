@@ -10,10 +10,48 @@ body,
     width: 400px;
     margin: 0 auto;
     background-color: rgba(62, 64, 64, 0.6);
-    border-radius: 2px;
+    border-radius: 10px;
     font-size: 3em;
     animation: orbit 20s linear infinite;
     text-align: center;
+    z-index: 200000;
+    position: relative;;
+}
+
+
+.blog1, .blog2 {
+    width: 40%;
+    margin: 20px auto;
+    background-color: rgba(62, 64, 64, 0.6);
+    border-radius: 10px;
+    font-size: 1.5em;
+    text-align: center;
+    padding: 20px;
+
+}
+
+.blogText {
+    font-size: 0.8em;
+    color: rgb(180, 255, 251);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.blog-title {
+    font-family: 'Bungee Spice', cursive;
+    font-size: 1.2em;
+    color: white;
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+.blog-img {
+    width: 400px;
+    max-height: 200px;
+    z-index: -1;
+    animation: imageInvert 10s linear infinite;
+    border-radius: 40px;
+    margin-top: 10px;
 }
 
 .top span:nth-child(1) { animation: shiftGradient 4.7s infinite; animation-delay: 0s; }
@@ -40,8 +78,21 @@ body,
     85% { background: linear-gradient(90deg, #7f00ff, #00fff7, #f64f59); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
 }
 
+
 @keyframes orbit {
-    0% { transform: rotate(0deg) translateX(100px) rotate(0deg); }
-    50% { transform: rotate(180deg) translateX(100px) rotate(-180deg); }
-    100% { transform: rotate(360deg) translateX(100px) rotate(-360deg); }
+    0% { transform: translate(-300px, 200px) rotate(0deg) translateX(-100px) rotate(0deg); }
+    6% { transform: scale(0.2) translate(-200px, 1000px) rotate(0deg) translateX(-100px) rotate(0deg); }
+    17% { transform: scale(1.2) translate(-100px, 100px) rotate(0deg) translateX(-100px) rotate(0deg); }
+    25% {transform: translate(500px, 200px) rotate(90deg) translateX(-100px);}
+    40% { transform: translate(-300px, 200px) rotate(180deg) translateX(-100px) rotate(180deg); };
+    50% {transform: scale(0.2) translate(-200px, 1000px) rotate(180deg) translateX(-100px) rotate(180deg);}
+    68% {transform: scale(1);}
+    75% {transform: translate(-1100px, 200px) rotate(270deg) translateX(-100px);}
+    83% {transform: scale(1.2) translate(0px, 0px) rotate(270deg) translateX(-100px) rotate(-270deg);}
+    100% { transform: translate(-300px, 200px) rotate(360deg) translateX(-100px) rotate(-360deg); }
+}
+
+@keyframes imageInvert {
+    0%, 100% { filter: invert(0%); }
+    50% { filter: invert(100%); }
 }
