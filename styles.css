@@ -7,7 +7,7 @@ body,
 } 
 
 .top {
-    width: 400px;
+    width: 30%;
     margin: 0 auto;
     background-color: rgba(62, 64, 64, 0.6);
     border-radius: 10px;
@@ -15,11 +15,11 @@ body,
     animation: orbit 20s linear infinite;
     text-align: center;
     z-index: 200000;
-    position: relative;;
+    position: relative;
 }
 
 
-.blog1, .blog2 {
+.blog1, .blog2, .blog3 {
     width: 40%;
     margin: 20px auto;
     background-color: rgba(62, 64, 64, 0.6);
@@ -30,11 +30,27 @@ body,
 
 }
 
+.blog3 {
+    animation: rotate 20s linear infinite;
+}
+
 .blogText {
     font-size: 0.8em;
     color: rgb(180, 255, 251);
     padding: 10px;
     border-radius: 10px;
+    background-color: #033635;
+}
+
+.blogText a {
+    color: rgb(183, 238, 74);
+    text-decoration: none;
+    font-weight: bold;
+    background-color: inherit;
+}
+
+.blogText p {
+        background-color: #033635;
 }
 
 .blog-title {
@@ -42,11 +58,24 @@ body,
     font-size: 1.2em;
     color: white;
     padding: 10px;
-    background-color: rgba(0, 0, 0, 0.6);
+    background-clip: padding-box;
+    border-radius: 8px;
+}
+
+#bt1 {
+     background: linear-gradient(90deg, #310650 0%, #033635 100%);
+}
+
+#bt2 {
+    background: linear-gradient(90deg, #21743c 0%, #6e025c 100%);
+}
+
+#bt3 {
+    background: linear-gradient(90deg, #80412a 0%, #1f8673 100%);
 }
 
 .blog-img {
-    width: 400px;
+    width: 35%;
     max-height: 200px;
     z-index: -1;
     animation: imageInvert 10s linear infinite;
@@ -68,6 +97,7 @@ body,
 .top span:nth-child(12) { animation: shiftGradient 4.7s infinite; animation-delay: 7.3s; }
 
 
+
 @keyframes shiftGradient {
     0%, 100% { background: linear-gradient(90deg, #6a0dad, #00fff7, #ffb347); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
     14% { background: linear-gradient(120deg, #00fff7, #ff00d4, #43e97b); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
@@ -82,17 +112,28 @@ body,
 @keyframes orbit {
     0% { transform: translate(-300px, 200px) rotate(0deg) translateX(-100px) rotate(0deg); }
     6% { transform: scale(0.2) translate(-200px, 1000px) rotate(0deg) translateX(-100px) rotate(0deg); }
+    12% { transform: scale(3); }
     17% { transform: scale(1.2) translate(-100px, 100px) rotate(0deg) translateX(-100px) rotate(0deg); }
     25% {transform: translate(500px, 200px) rotate(90deg) translateX(-100px);}
     40% { transform: translate(-300px, 200px) rotate(180deg) translateX(-100px) rotate(180deg); };
+    46% { transform: scale(4) rotate(-180deg); }
     50% {transform: scale(0.2) translate(-200px, 1000px) rotate(180deg) translateX(-100px) rotate(180deg);}
     68% {transform: scale(1);}
     75% {transform: translate(-1100px, 200px) rotate(270deg) translateX(-100px);}
     83% {transform: scale(1.2) translate(0px, 0px) rotate(270deg) translateX(-100px) rotate(-270deg);}
+    90% {transform: scale(1);}
+    96% { transform: scale(0.2) translate(-200px, 1000px) rotate(360deg) translateX(-100px) rotate(-360deg); }
     100% { transform: translate(-300px, 200px) rotate(360deg) translateX(-100px) rotate(-360deg); }
 }
 
 @keyframes imageInvert {
     0%, 100% { filter: invert(0%); }
     50% { filter: invert(100%); }
+}
+
+@keyframes rotate {
+    0% { transform: rotate(0deg); }
+    25% { transform: rotate(30deg); }
+    75% { transform: rotate(-30deg); }
+    100% { transform: rotate(0deg); }
 }
